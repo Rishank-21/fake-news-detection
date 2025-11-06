@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+nltk>=3.8
+streamlit
+plotly
+joblib
